@@ -96,6 +96,7 @@ window.WORKS = [
   { id: "aveiro", room: "city", title: "Aveiro", year: 2026, medium: "Acrylic on canvas", size: [155, 90], w: 3472, h: 1891, large: true },
   { id: "umbral-de-fuego", room: "city", title: "Umbral de Fuego", year: 2026, medium: "Acrylic on canvas", size: [155, 90], w: 913, h: 658 },
   { id: "mujeres-guajiras", room: "city", title: "Mujeres Guajiras", year: 2026, medium: "Acrylic on canvas", size: [155, 90], w: 604, h: 1088 },
+  { id: "untitled-four-women", room: "city", title: null, medium: "Acrylic on canvas", size: null, w: 1227, h: 1281 },
   { id: "cidade-em-chamas", room: "city", title: "Cidade em Chamas de Cor", medium: "Acrylic on canvas", size: [120, 60], w: 475, h: 596 },
   { id: "after-the-noise", room: "city", title: "After the Noise", medium: "Acrylic on canvas", size: [120, 60], w: 3166, h: 1568, large: true },
   { id: "untitled-3110", room: "city", title: null, medium: "Acrylic on canvas", size: [120, 60], w: 3500, h: 2120, large: true },
